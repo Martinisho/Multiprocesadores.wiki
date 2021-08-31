@@ -8,4 +8,4 @@ A continuación se ve el grafico resultante de esta actividad:
 
 ![](https://github.com/Martinisho/Multiprocesadores/blob/ec024ee6893c3a0fe197deb7b08d460253689e53/Actividad%201.5/EXCEL_KsNg3Oy6LW.png)
 
-Como podemos ver el resultado es diferente al anterior, ya que con 2 hilos tenemos un muy buen resultado, luego empeora un poco, pero podemos observar que el numero óptimo de hilos sigue estando aproximadamente en el mismo rango.
+Como podemos ver el resultado es diferente al anterior, ya que con 2 hilos tenemos un muy buen resultado, luego empeora un poco, pero podemos observar que el numero óptimo de hilos sigue estando aproximadamente en el mismo rango. Los mejores resulados los observamos al usar 14 y 16 hilos.
